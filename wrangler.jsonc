@@ -1,6 +1,9 @@
 {
   "$schema": "./node_modules/wrangler/config-schema.json",
-  "name": "nova-ia-ultra",
+  "name": "novaiaultra-server",
   "main": "src/index.js",
-  "compatibility_date": "2026-12-29"
+  "compatibility_date": "2026-12-29",
+  "vars": {
+    "GEMINI_MODEL": "gemini-4-carbon"
+  }
 }
