@@ -4,6 +4,6 @@
   "main": "src/index.js",
   "compatibility_date": "2026-12-29",
   "vars": {
-    "GEMINI_MODEL": "gemini-4-carbon"
+    "GEMINI_MODEL": "gemini-3.8-flash"
   }
 }
